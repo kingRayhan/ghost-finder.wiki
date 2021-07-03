@@ -1,11 +1,14 @@
-To get contentApiKey you need to go to `Settings` > `Integrations`.
+To get contentApiKey you need to go to `Integrations`.
 
-Click `Custom integrations` then give a name to `New custom integration` and then click create.
+![image](https://user-images.githubusercontent.com/7611746/124347957-044e7880-dc09-11eb-90bb-0728fa7ebc2d.png)
 
-![image](https://user-images.githubusercontent.com/7611746/55488039-18355980-5651-11e9-9f6f-a77af63c7a23.png)
+Click `Add custom integrations` then give a name to `New custom integration` and then click create.
+
+![image](https://user-images.githubusercontent.com/7611746/124347982-319b2680-dc09-11eb-8416-cad2f1be8eaa.png)
+![image](https://user-images.githubusercontent.com/7611746/124347998-4ecff500-dc09-11eb-8d96-fd7286d74b42.png)
 
 After then you will find your `Content API Key` , `Admin API Key` , `API URL`
-![image](https://user-images.githubusercontent.com/7611746/55488304-a4e01780-5651-11e9-971b-f0709a4faa9a.png)
+![image](https://user-images.githubusercontent.com/7611746/124348027-7cb53980-dc09-11eb-8e2b-fc98a4ce78e0.png)
 
 
 
